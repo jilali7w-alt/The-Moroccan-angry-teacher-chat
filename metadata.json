@@ -1,0 +1,7 @@
+{
+  "name": "Si Mohammed: The Angry Professor",
+  "description": "An interactive experience with a legendary 56-year-old Moroccan high school teacher who is suspicious of his students' suspiciously perfect grades.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
